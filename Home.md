@@ -1,1 +1,1 @@
-Welcome to the ISO2-2022-BC03-Testing-P2 wiki!
+En esta wiki se realizará el informe obtenido de las prácticas de testing y mantenimiento.
